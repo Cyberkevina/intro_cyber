@@ -1,0 +1,1 @@
+chmod +x add_users_to_group.sh
